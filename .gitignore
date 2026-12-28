@@ -49,3 +49,20 @@ tmp/
 *.tmp
 *.temp
 ~$*
+
+# Local AI authentication and credentials (never commit)
+.codex/
+.claude/
+.gemini/
+.credentials.json
+id_rsa
+id_ed25519
+id_ecdsa
+oauth_creds.json
+.git-credentials
+.netrc
+.aws/
+.kube/
+.env
+.env.*
+!.env.example
