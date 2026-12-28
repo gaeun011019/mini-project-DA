@@ -66,3 +66,9 @@ oauth_creds.json
 .env
 .env.*
 !.env.example
+
+# Standalone local agent authentication files
+.claude.json
+.codex.json
+.mcp.local.json
+auth.json
